@@ -86,7 +86,7 @@ const HeroSection = () => {
             <span>Join Us on Telegram</span>
           </a>
           <a
-            href="https://buymeacoffee.com/tarazedu"
+            href="https://square.link/u/54VNt1kn"
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-3 bg-white hover:bg-gray-50 text-[#739C14] text-lg font-semibold py-4 px-10 rounded-full shadow-xl hover:shadow-2xl transition-all duration-300 transform hover:scale-105 hover:-translate-y-1 border-2 border-[#739C14]"

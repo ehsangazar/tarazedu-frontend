@@ -39,7 +39,7 @@ const Mission = () => {
                 Help us continue this mission by supporting our work
               </p>
               <a
-                href="https://buymeacoffee.com/tarazedu"
+                href="https://square.link/u/54VNt1kn"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-gradient-to-r from-[#739C14] to-[#8BB825] hover:from-[#577714] hover:to-[#739C14] text-white px-8 py-3 rounded-full font-semibold text-lg shadow-lg hover:shadow-xl transition-all duration-300 transform hover:scale-105"

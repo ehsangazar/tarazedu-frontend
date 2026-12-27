@@ -3,7 +3,7 @@ import { FaHeart } from "react-icons/fa";
 const FloatingDonateButton = () => {
   return (
     <a
-      href="https://buymeacoffee.com/tarazedu"
+      href="https://square.link/u/54VNt1kn"
       target="_blank"
       rel="noopener noreferrer"
       className="fixed bottom-6 right-6 z-40 flex items-center gap-2 bg-gradient-to-r from-[#739C14] to-[#8BB825] hover:from-[#577714] hover:to-[#739C14] text-white px-5 py-3 rounded-full shadow-2xl hover:shadow-3xl transition-all duration-300 transform hover:scale-110 group"

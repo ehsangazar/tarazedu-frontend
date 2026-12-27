@@ -145,7 +145,7 @@ const Footer = () => {
               Taraz is a free online platform connecting students with teachers from diverse disciplines, passionate volunteers, and donors who share the same belief in free, equal, and accessible education for all.
             </p>
             <a
-              href="https://buymeacoffee.com/tarazedu"
+              href="https://square.link/u/54VNt1kn"
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-gradient-to-r from-[#739C14] to-[#8BB825] hover:from-[#577714] hover:to-[#739C14] text-white px-4 py-2 rounded-full text-sm font-semibold transition-all duration-300 transform hover:scale-105 mb-4"
