@@ -4,7 +4,7 @@ import PersonTile from "../components/PersonTile/PersonTile";
 import shadiSvg from "/shadi.svg";
 import melikaSvg from "/melika.svg";
 import reyhaneSvg from "/reyhane.svg";
-import ehsanSvg from "/ehsan.svg";
+import ehsanSvg from "/ehsan-gazar.jpg";
 import sajedeSvg from "/sajede.svg";
 import shirinSvg from "/shirin.svg";
 import fatemeSvg from "/fateme.svg";
@@ -410,10 +410,10 @@ const Home = () => {
                     <span>Core Team Member</span>
                   </div>
                   <p className="text-gray-600 text-base leading-relaxed">
-                    Programming instructor and technical lead, dedicated to
-                    empowering students with practical skills and real-world
-                    project experience. Bridging technology and education to
-                    shape the future.
+                    Principal Forward Deployed Engineer, AI Transformation, and
+                    founder of Vatan. Leads Taraz&apos;s technology and teaches
+                    programming, helping students build real projects and
+                    practical skills that open doors to their future.
                   </p>
                 </div>
               </div>
